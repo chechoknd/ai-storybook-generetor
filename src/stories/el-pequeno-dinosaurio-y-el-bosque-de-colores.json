@@ -1,0 +1,125 @@
+{
+  "title": "El pequeno dinosaurio y el bosque de colores",
+  "style": "Ilustracion de cuento infantil, acuarela digital 3D, colores pastel brillantes, iluminacion calida de manana, personajes tiernos y amigables, bosque magico lleno de frutas coloridas, fondos claros y alegres, composicion simple y expresiva",
+  "characters": [
+    {
+      "name": "Dino",
+      "description": "Un pequeno dinosaurio joven, curioso, alegre y aventurero",
+      "appearance": "Dinosaurio pequeno y rechoncho de color verde brillante, ojos grandes marrones, cola corta, escamas suaves, sonrisa dulce y expresion curiosa",
+      "accessories": "mochila amarilla pequena",
+      "colorPalette": "verde brillante, amarillo, marron"
+    },
+    {
+      "name": "Azulito",
+      "description": "El amigo de Dino, trabajador, amable y concentrado en construir su nido",
+      "appearance": "Dinosaurio pequeno de color azul cielo, cuerpo redondeado, ojos grandes color miel, pequeñas crestas suaves en la cabeza, expresion amistosa",
+      "accessories": "ramitas y hojas pequenas para hacer un nido",
+      "colorPalette": "azul cielo, miel, verde hoja"
+    },
+    {
+      "name": "Abuela",
+      "description": "Una abuela dinosauria sabia, carinosa y paciente",
+      "appearance": "Dinosaurio de cuello largo de color azul claro, expresion dulce, arrugas suaves de sonrisa, ojos calidos, postura tranquila y maternal",
+      "accessories": "delantal blanco de cocina, anteojos de lectura de media luna",
+      "colorPalette": "azul claro, blanco, gris suave"
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "description": "Una manana luminosa, Dino decide aventurarse mas alla del valle donde vive mientras mira un sendero que se pierde entre colinas verdes",
+      "setting": "valle prehistorico alegre, colinas verdes, flores pequenas, cielo azul claro, luz calida de manana",
+      "characters": ["Dino"],
+      "action": "Dino ajustando su mochila amarilla y mirando el camino con emocion"
+    },
+    {
+      "id": 2,
+      "description": "Azulito esta ocupado construyendo un nido con ramitas y hojas, mientras Dino se despide con una sonrisa antes de irse solo",
+      "setting": "rincon tranquilo del valle, arbol bajo, montoncito de ramitas, hojas suaves, luz de manana",
+      "characters": ["Dino", "Azulito"],
+      "action": "Azulito colocando ramitas con cuidado, Dino saludando alegremente con una patita"
+    },
+    {
+      "id": 3,
+      "description": "Dino camina y camina hasta llegar a un bosque magico lleno de colores, con arboles de hojas moradas y suelo cubierto de puntos rojos y naranjas",
+      "setting": "entrada de un bosque de colores, hojas moradas, puntos rojos y naranjas en el suelo, rayos de sol atravesando las ramas, ambiente dulce y maravilloso",
+      "characters": ["Dino"],
+      "action": "Dino dando saltos de alegria con ojos muy abiertos al descubrir el bosque"
+    },
+    {
+      "id": 4,
+      "description": "Dino descubre que los colores del bosque son frutas escondidas por todas partes y encuentra una fruta amarilla brillante entre hojas verdes",
+      "setting": "bosque colorido con plantas bajas, hojas grandes, pequenas frutas ocultas, luz dorada suave",
+      "characters": ["Dino"],
+      "action": "Dino sosteniendo una banana amarilla con sorpresa y curiosidad"
+    },
+    {
+      "id": 5,
+      "description": "Dino prueba la banana jugosa y sonrie feliz, mientras mas frutas coloridas brillan suavemente alrededor del bosque",
+      "setting": "claro del bosque de colores, hojas moradas arriba, suelo con puntos naranjas, frutas amarillas escondidas entre plantas",
+      "characters": ["Dino"],
+      "action": "Dino comiendo una rodaja de banana con una sonrisa grande y dulce"
+    },
+    {
+      "id": 6,
+      "description": "Dino encuentra una manzana roja brillante sobre una piedra cubierta de musgo y la observa como si fuera un tesoro",
+      "setting": "sendero dentro del bosque colorido, piedra con musgo, rayos de sol, hojas moradas y frutas rojas en las ramas",
+      "characters": ["Dino"],
+      "action": "Dino levantando la manzana roja con emocion y ojos brillantes"
+    },
+    {
+      "id": 7,
+      "description": "Dino descubre uvas moradas, naranjas dulces y fresas rojas, llenando su mochila amarilla con una cosecha alegre y colorida",
+      "setting": "claro abundante del bosque de frutas, racimos de uvas moradas, naranjas redondas, fresas rojas, hojas verdes y moradas",
+      "characters": ["Dino"],
+      "action": "Dino guardando frutas en su mochila amarilla con cuidado y alegria"
+    },
+    {
+      "id": 8,
+      "description": "Dino regresa a casa emocionado con su mochila llena de frutas, caminando por el valle mientras el sol ilumina su cosecha",
+      "setting": "camino de regreso al valle, colinas verdes, cielo azul, flores pequenas, frutas asomando de la mochila amarilla",
+      "characters": ["Dino"],
+      "action": "Dino caminando rapido y feliz, cuidando que no se caigan las frutas"
+    },
+    {
+      "id": 9,
+      "description": "La Abuela recibe a Dino con los brazos abiertos y sonrie al ver todas las frutas coloridas que trae desde el bosque",
+      "setting": "casa acogedora de la Abuela, cocina rustica con mesa de madera, ventana luminosa, canastos y utensilios sencillos",
+      "characters": ["Dino", "Abuela"],
+      "action": "Dino mostrando orgulloso las frutas, Abuela inclinada con una sonrisa carinosa"
+    },
+    {
+      "id": 10,
+      "description": "Dino y la Abuela preparan juntos una ensalada de frutas frescas en un tazon grande, llena de fresas, banana, manzana, naranja y uvas",
+      "setting": "mesa de cocina iluminada por luz calida, tazon grande de madera, frutas cortadas de colores brillantes, ambiente familiar y feliz",
+      "characters": ["Dino", "Abuela"],
+      "action": "Abuela mezclando la ensalada con ternura, Dino agregando frutas con una sonrisa emocionada"
+    },
+    {
+      "id": 11,
+      "description": "Dino disfruta un tazon de ensalada de frutas fria y colorida, sintiendose lleno de alegria despues de su aventura en el bosque",
+      "setting": "cocina acogedora, mesa de madera, ventana con vista al valle, tazon de frutas coloridas en primer plano",
+      "characters": ["Dino", "Abuela"],
+      "action": "Dino comiendo feliz la ensalada de frutas, Abuela mirandolo con orgullo y carino"
+    }
+  ],
+  "recipe": {
+    "title": "Ensalada de frutas frescas",
+    "description": "Una ensalada fria, dulce y colorida para llenar la barriga y el corazon de alegria despues de una aventura.",
+    "ingredients": [
+      "1 taza de fresas picadas",
+      "1 banana en rodajas",
+      "1 manzana cortada en cubos",
+      "1 naranja pelada y en gajos",
+      "1/2 taza de uvas verdes o moradas",
+      "1 cucharada de miel o jugo de limon opcional"
+    ],
+    "steps": [
+      "Lava bien todas las frutas.",
+      "Corta las frutas en trozos pequenos.",
+      "Mezcla todas las frutas en un tazon grande.",
+      "Anade miel o jugo de limon si deseas un toque extra de sabor.",
+      "Sirve la ensalada fria y disfruta."
+    ]
+  }
+}

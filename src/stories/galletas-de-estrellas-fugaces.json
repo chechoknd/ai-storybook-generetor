@@ -1,0 +1,78 @@
+{
+  "title": "Galletas de estrellas fugaces",
+  "style": "Ilustración de libro de cuentos infantil, acuarela digital 3D, mágico, colores pastel suaves, iluminación cálida, partículas de polvo brillantes y flotantes, diseño de personajes tierno y amigable",
+  "characters": [
+    {
+      "name": "Dino",
+      "description": "Un pequeño dinosaurio joven, tierno y muy entusiasta",
+      "appearance": "Dinosaurio pequeño y rechoncho, de color verde brillante, ojos grandes y marrones, cola corta, escamas suaves y expresión alegre",
+      "accessories": "una pequeña mochila amarilla",
+      "colorPalette": "verde brillante, amarillo, marrón"
+    },
+    {
+      "name": "Lila",
+      "description": "La inteligente y curiosa amiga dinosaurio de Dino",
+      "appearance": "Triceratops pequeña de color morado suave, tres pequeños cuernos redondeados en la cabeza, ojos grandes y expresivos",
+      "accessories": "una flor rosa detrás de su oreja",
+      "colorPalette": "morado suave, lavanda, rosa"
+    },
+    {
+      "name": "Abuela",
+      "description": "Una amable y cariñosa abuela dinosaurio",
+      "appearance": "Dinosaurio de cuello largo de color azul claro, expresión cálida con arrugas de sonrisa, mirada dulce",
+      "accessories": "un delantal de encaje blanco, anteojos de lectura de media luna en el hocico",
+      "colorPalette": "azul claro, blanco, gris suave"
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "description": "Dino y Lila miran maravillados hacia el cielo desde una colina de hierba mientras una brillante estrella fugaz dorada cruza el cielo del atardecer, dejando un rastro mágico que baja hacia el bosque",
+      "setting": "colina de hierba al atardecer, cielo azul profundo con estrellas, un bosque denso al fondo, luz suave de la tarde",
+      "characters": ["Dino", "Lila"],
+      "action": "Dino señalando al cielo con emoción, Lila mirando con ojos muy abiertos y asombrados"
+    },
+    {
+      "id": 2,
+      "description": "Dino y Lila descubren un claro mágico en el bosque donde el suelo brilla con polvo dorado y plateado, con especias mágicas flotando en el aire",
+      "setting": "claro de bosque encantado, árboles antiguos con musgo, partículas de polvo dorado y plateado flotando, atmósfera mágica",
+      "characters": ["Dino", "Lila"],
+      "action": "Dino sosteniendo un puñado de polvo dorado brillante y oliendo su aroma a canela, Lila probando un granito de miel cristalizada y sonriendo"
+    },
+    {
+      "id": 3,
+      "description": "Un fuerte viento sopla en el claro del bosque, haciendo volar las especias brillantes en remolinos mientras Dino y Lila intentan recogerlas de prisa",
+      "setting": "el mismo claro del bosque, corrientes de viento dinámicas visibles a través de los remolinos de polvo dorado",
+      "characters": ["Dino", "Lila"],
+      "action": "Dino y Lila atrapando el polvo brillante con sus manos y guardándolo dentro de la mochila amarilla de Dino"
+    },
+    {
+      "id": 4,
+      "description": "Dino y Lila están en una cocina rústica y acogedora mostrándole los ingredientes brillantes a la Abuela, quien los recibe con una sonrisa cálida",
+      "setting": "cocina rústica acogedora, estantes de madera con frascos, una chimenea de piedra, luz cálida de lámparas",
+      "characters": ["Dino", "Lila", "Abuela"],
+      "action": "Dino abriendo su mochila emocionado para mostrar el polvo brillante, la Abuela inclinándose sonriente mientras huele el aroma a canela"
+    },
+    {
+      "id": 5,
+      "description": "Dino, Lila y la Abuela trabajan juntos alrededor de una mesa de cocina mezclando una masa de galletas dorada que tiene ligeros destellos mágicos dentro de un gran tazón de cerámica",
+      "setting": "mesa de madera de la cocina, ingredientes para hornear como harina, ramas de canela y un frasco de miel esparcidos por la mesa",
+      "characters": ["Dino", "Lila", "Abuela"],
+      "action": "Lila mezclando la masa, Dino estirando la masa, la Abuela guiándolos con cariño"
+    },
+    {
+      "id": 6,
+      "description": "Una bandeja de galletas recién horneadas en forma de estrella reposa sobre la mesa de madera, las galletas están doradas y emiten un suave y cálido brillo mágico",
+      "setting": "mesa de la cocina, luz suave de la tarde combinada con el brillo cálido del horno al fondo",
+      "characters": ["Dino", "Lila", "Abuela"],
+      "action": "Dino y Lila comiendo galletas con forma de estrella, la Abuela mirándolos con afecto"
+    },
+    {
+      "id": 7,
+      "description": "Dino y Lila se sientan junto a una gran ventana de la cocina por la noche, comiendo sus galletas de estrella brillantes y mirando hacia un hermoso cielo estrellado",
+      "setting": "asiento acogedor junto a la ventana por dentro, noche oscura y estrellada afuera del cristal con estrellas fugaces lejanas",
+      "characters": ["Dino", "Lila"],
+      "action": "ambos amigos comiendo felices, mirando el cielo nocturno"
+    }
+  ]
+}

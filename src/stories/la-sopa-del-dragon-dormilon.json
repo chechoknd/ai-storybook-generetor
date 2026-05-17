@@ -1,0 +1,133 @@
+{
+  "title": "La sopa del dragon dormilon",
+  "style": "Ilustracion de cuento infantil, acuarela digital 3D, colores pastel suaves, iluminacion calida y acogedora, personajes tiernos y amigables, ambiente magico de bosque prehistorico, fondos claros con detalles encantadores, composicion simple y expresiva",
+  "characters": [
+    {
+      "name": "Dino",
+      "description": "Un pequeno dinosaurio joven, curioso, tierno y entusiasta",
+      "appearance": "Dinosaurio pequeno y rechoncho de color verde brillante, ojos grandes marrones, cola corta, escamas suaves, expresion alegre y curiosa",
+      "accessories": "mochila amarilla pequena",
+      "colorPalette": "verde brillante, amarillo, marron"
+    },
+    {
+      "name": "Rex",
+      "description": "El amigo triceratops de Dino, valiente, gloton y muy expresivo",
+      "appearance": "Triceratops pequeno y robusto de color naranja suave, tres cuernos redondeados, volante de la cabeza crema, ojos grandes y amigables, cuerpo tierno y fuerte",
+      "accessories": "panuelo azul atado al cuello",
+      "colorPalette": "naranja suave, crema, azul"
+    },
+    {
+      "name": "Lilo",
+      "description": "Una pequena pterosaurio curiosa, ligera y muy imaginativa",
+      "appearance": "Pterosaurio pequena de color lavanda, alas redondeadas, pico corto y amable, ojos grandes color miel, cuerpo pequeno y delicado",
+      "accessories": "bufanda rosa corta que ondea suavemente",
+      "colorPalette": "lavanda, rosa, miel"
+    },
+    {
+      "name": "Abuela",
+      "description": "Una abuela dinosaurio carinosa, sabia y protectora",
+      "appearance": "Dinosaurio de cuello largo de color azul claro, expresion dulce, arrugas suaves de sonrisa, ojos calidos, postura tranquila y maternal",
+      "accessories": "delantal blanco de cocina, anteojos de lectura de media luna",
+      "colorPalette": "azul claro, blanco, gris suave"
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "description": "Dino, Rex y Lilo juegan felices cerca de un rio brillante cuando descubren una cueva escondida entre rocas cubiertas de musgo",
+      "setting": "orilla de un rio en un bosque prehistorico, agua azul clara, piedras redondeadas, helechos grandes, luz suave de la tarde",
+      "characters": ["Dino", "Rex", "Lilo"],
+      "action": "Dino senalando la cueva con curiosidad, Rex mirando sorprendido, Lilo flotando cerca con sus alas abiertas"
+    },
+    {
+      "id": 2,
+      "description": "Dentro de la cueva, los tres amigos encuentran un enorme huevo blanco con manchas doradas que brilla suavemente sobre un nido de hojas",
+      "setting": "cueva rocosa acogedora, entrada iluminada por el sol, nido de hojas secas y musgo, reflejos dorados sobre las piedras",
+      "characters": ["Dino", "Rex", "Lilo"],
+      "action": "Rex abriendo mucho los ojos, Lilo levantando sus alas emocionada, Dino acercandose con cuidado al huevo"
+    },
+    {
+      "id": 3,
+      "description": "Los amigos imaginan que del huevo nacera un dragon grande y tierno con alas enormes, rodeado de humo magico y estrellas doradas",
+      "setting": "escena de imaginacion dentro de la cueva, fondo suave y nebuloso, silueta amistosa de dragon bebe, destellos dorados flotando",
+      "characters": ["Dino", "Rex", "Lilo"],
+      "action": "Dino sonando despierto, Rex imaginando fuego suave en forma de corazon, Lilo mirando la fantasia con asombro"
+    },
+    {
+      "id": 4,
+      "description": "Pasan las horas y el huevo no se mueve, mientras Dino bosteza y los amigos esperan sentados junto al nido",
+      "setting": "misma cueva, luz de tarde mas baja, sombras suaves, el huevo blanco con manchas doradas quieto en el centro",
+      "characters": ["Dino", "Rex", "Lilo"],
+      "action": "Dino bostezando, Rex apoyando la barbilla en sus patas, Lilo sentada con las alas recogidas"
+    },
+    {
+      "id": 5,
+      "description": "El sol empieza a ocultarse y el aire se vuelve frio, los estomagos de Dino, Rex y Lilo rugen mientras miran hacia el camino de casa",
+      "setting": "salida de la cueva al atardecer, cielo naranja y rosa, rio al fondo, hojas movidas por una brisa fresca",
+      "characters": ["Dino", "Rex", "Lilo"],
+      "action": "Rex tocandose la barriga con hambre, Lilo frotandose la barriga, Dino mirando preocupado pero decidido"
+    },
+    {
+      "id": 6,
+      "description": "Dino, Rex y Lilo llegan a la cocina de la Abuela, donde una olla grande de sopa humeante llena la habitacion con luz calida",
+      "setting": "cocina rustica y acogedora, mesa de madera, chimenea de piedra, frascos en estantes, olla grande sobre el fuego, vapor suave como aliento de dragon",
+      "characters": ["Dino", "Rex", "Lilo", "Abuela"],
+      "action": "Abuela sirviendo sopa con una sonrisa, los tres pequenos entrando cansados y maravillados por el aroma"
+    },
+    {
+      "id": 7,
+      "description": "Los amigos comen sopa caliente en tazones de madera mientras le cuentan a la Abuela sobre el misterioso huevo de dragon",
+      "setting": "mesa de cocina iluminada por fuego calido, tazones humeantes, cucharas de madera, ingredientes coloridos sobre una repisa",
+      "characters": ["Dino", "Rex", "Lilo", "Abuela"],
+      "action": "Dino hablando emocionado, Rex comiendo con felicidad, Lilo gesticulando con sus alas, Abuela escuchando con ternura"
+    },
+    {
+      "id": 8,
+      "description": "La Abuela explica con calma que tal vez el dragon no estaba listo para despertar, mientras el vapor de la sopa forma una pequena nube con forma de dragon dormido",
+      "setting": "cocina acogedora de noche, luz dorada de la chimenea, ventana con cielo estrellado, vapor magico elevandose desde los tazones",
+      "characters": ["Dino", "Rex", "Lilo", "Abuela"],
+      "action": "Abuela hablando con sabiduria, Dino mirando el vapor con ojos brillantes, Rex y Lilo sonriendo reconfortados"
+    },
+    {
+      "id": 9,
+      "description": "Despues de cenar, Dino piensa que quizas el huevo era una gran roca blanca, pero sonrie al recordar que la verdadera magia fue la sopa de la Abuela",
+      "setting": "habitacion tranquila junto a la cocina, noche estrellada afuera, mesa recogida, ultima luz calida de la chimenea",
+      "characters": ["Dino", "Abuela"],
+      "action": "Dino abrazando su tazon vacio con una sonrisa tranquila, Abuela acomodando una manta sobre sus hombros"
+    },
+    {
+      "id": 10,
+      "description": "Una vista final muestra la cueva bajo la luna, con el huevo blanco de manchas doradas quieto y misterioso, mientras una pequena nube de vapor con forma de dragon flota en el cielo",
+      "setting": "cueva junto al rio durante la noche, luna grande, estrellas suaves, rocas plateadas, bosque silencioso y magico",
+      "characters": [],
+      "action": "el huevo permanece quieto en su nido, creando un final misterioso y tierno"
+    }
+  ],
+  "recipe": {
+    "title": "Sopa del Dragon Dormilon",
+    "description": "Una sopa calentita para esperar a los dragones o para entrar en calor despues de una aventura en el bosque.",
+    "servings": 4,
+    "ingredients": [
+      "1 pechuga de pollo desmenuzada",
+      "1 litro de caldo de pollo",
+      "1 zanahoria en rodajas",
+      "1 papa en cubos",
+      "1/2 taza de fideos tipo cabello de angel o estrellitas",
+      "1 ramita de apio picado",
+      "1 diente de ajo picado",
+      "1 cebolla pequena picada",
+      "1 hoja de laurel",
+      "1 pizca de tomillo",
+      "Sal y pimienta al gusto",
+      "Un chorrito de jugo de limon opcional"
+    ],
+    "steps": [
+      "En una olla grande, calienta un poco de aceite y sofrie la cebolla, el ajo y el apio hasta que esten doraditos.",
+      "Agrega el caldo de pollo y deja hervir. Luego anade la zanahoria, la papa, la hoja de laurel y el tomillo.",
+      "Incorpora la pechuga de pollo desmenuzada y deja cocinar a fuego medio durante 15 minutos.",
+      "Anade los fideos y cocina por 5 minutos mas, hasta que esten suaves.",
+      "Ajusta la sal y la pimienta. Si quieres, agrega un chorrito de jugo de limon para darle un sabor especial.",
+      "Sirve caliente y disfruta el vapor que sube, como si fuera el aliento de un dragon dormilon."
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "title": "T-Rex Learns About Strangers",
+  "style": "Children's storybook illustration, 2D digital cartoon, soft pastel colors, warm lighting, friendly and cute art style, simplified backgrounds, storybook quality",
+  "characters": [
+    {
+      "name": "Rexy",
+      "description": "A small, friendly baby dinosaur",
+      "appearance": "Round green body, short arms, big expressive eyes, tiny teeth showing a smile, orange belly, beige claws",
+      "accessories": "red bandana around the neck",
+      "colorPalette": "soft green, warm orange, beige, red"
+    },
+    {
+      "name": "Mama",
+      "description": "A kind and protective mother dinosaur",
+      "appearance": "Taller green dinosaur, gentle smile, larger build but still soft and round, orange belly, warm protective posture",
+      "accessories": "carries a small woven bag",
+      "colorPalette": "forest green, warm orange, brown"
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "description": "Rexy is walking happily in a sunny green park with flowers and butterflies, wearing his red bandana",
+      "setting": "bright sunny park with green grass, colorful flowers, blue sky with fluffy clouds",
+      "characters": ["Rexy"],
+      "action": "walking happily, looking around curiously"
+    },
+    {
+      "id": 2,
+      "description": "A friendly-looking stranger dinosaur approaches Rexy in the park offering a flower",
+      "setting": "same sunny park near a big oak tree",
+      "characters": ["Rexy"],
+      "action": "being approached, looking unsure"
+    },
+    {
+      "id": 3,
+      "description": "Mama arrives and gently places herself between Rexy and the stranger, explaining safety rules",
+      "setting": "park under the oak tree, afternoon golden light",
+      "characters": ["Rexy", "Mama"],
+      "action": "Mama protecting Rexy, gentle teaching moment"
+    },
+    {
+      "id": 4,
+      "description": "Rexy and Mama walk home together holding claws, the sun is setting with warm orange and pink colors",
+      "setting": "path leading home from the park, sunset sky",
+      "characters": ["Rexy", "Mama"],
+      "action": "walking together, happy ending scene"
+    },
+    {
+      "id": 5,
+      "description": "Rexy is eating dinner at home with Mama, a colorful plate of leaves and berries on the wooden table",
+      "setting": "cozy dinosaur home cave with warm firelight, wooden table, family drawings on the wall",
+      "characters": ["Rexy", "Mama"],
+      "action": "eating together, smiling, happy family moment"
+    },
+    {
+      "id": 6,
+      "description": "Rexy is brushing his teeth before bed in a cave bathroom with a leaf towel and a shell cup",
+      "setting": "cozy cave bathroom with stone sink, warm torchlight, leaf curtains",
+      "characters": ["Rexy"],
+      "action": "brushing teeth, standing on a small stool, looking cute in pajamas"
+    },
+    {
+      "id": 7,
+      "description": "Mama tucks Rexy into a leaf-bed and reads him a bedtime story, a small fire crackles nearby",
+      "setting": "bedroom cave with soft moss bed, leaf blanket, warm firelight, books on a stone shelf",
+      "characters": ["Rexy", "Mama"],
+      "action": "Mama reading a storybook, Rexy cozy in bed listening"
+    },
+    {
+      "id": 8,
+      "description": "Rexy sleeping peacefully in his leaf-bed, the red bandana folded on the nightstand, a starry night sky visible through the cave entrance",
+      "setting": "dark cave bedroom, moonlight streaming in, stars outside, soft warm glow from dying embers",
+      "characters": ["Rexy"],
+      "action": "sleeping peacefully, hugging a small leaf toy"
+    }
+  ]
+}
